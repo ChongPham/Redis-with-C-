@@ -1,0 +1,15 @@
+/workspace/RedisClone/bin/Debug/net8.0/RedisClone
+/workspace/RedisClone/bin/Debug/net8.0/RedisClone.deps.json
+/workspace/RedisClone/bin/Debug/net8.0/RedisClone.runtimeconfig.json
+/workspace/RedisClone/bin/Debug/net8.0/RedisClone.dll
+/workspace/RedisClone/bin/Debug/net8.0/RedisClone.pdb
+/workspace/RedisClone/obj/Debug/net8.0/RedisClone.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/RedisClone/obj/Debug/net8.0/RedisClone.AssemblyInfoInputs.cache
+/workspace/RedisClone/obj/Debug/net8.0/RedisClone.AssemblyInfo.cs
+/workspace/RedisClone/obj/Debug/net8.0/RedisClone.csproj.CoreCompileInputs.cache
+/workspace/RedisClone/obj/Debug/net8.0/RedisClone.sourcelink.json
+/workspace/RedisClone/obj/Debug/net8.0/RedisClone.dll
+/workspace/RedisClone/obj/Debug/net8.0/refint/RedisClone.dll
+/workspace/RedisClone/obj/Debug/net8.0/RedisClone.pdb
+/workspace/RedisClone/obj/Debug/net8.0/RedisClone.genruntimeconfig.cache
+/workspace/RedisClone/obj/Debug/net8.0/ref/RedisClone.dll
